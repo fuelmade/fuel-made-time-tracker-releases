@@ -12,7 +12,7 @@ Open the `.dmg` you downloaded. In the window that opens, drag **Fuel Made Time 
 
 Open **Applications** and double-click **Fuel Made Time Tracker**. macOS will say it can't check the app for malicious software. That's expected: Fuel Made signs the app itself instead of going through Apple.
 
-Click **Done**. Don't move it to the Bin.
+Click **Done**. Don’t click Move to Trash.
 
 ## 3. Allow it in System Settings
 
